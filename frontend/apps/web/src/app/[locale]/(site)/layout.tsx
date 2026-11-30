@@ -4,7 +4,6 @@ import type { ReactNode } from "react";
 
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
-import { SiteNavbar } from "@/components/layout/site-navbar";
 import { VerifyEmailBanner } from "@/components/layout/verify-email-banner";
 import { request } from "@/lib/api";
 import { navItems } from "@/lib/nav";
@@ -16,7 +15,7 @@ interface Props {
 }
 
 /**
- * Metronic Layout 9: fixed header, menu bar, centred content, footer.
+ * Metronic Layout 9: fixed header with the main menu, centred content, footer.
  * Reading the session makes these pages render per request.
  */
 export default async function SiteLayout({ children, params }: Props) {
@@ -41,7 +40,6 @@ export default async function SiteLayout({ children, params }: Props) {
         {t("skipToContent")}
       </a>
       <SiteHeader user={user} items={items} />
-      <SiteNavbar items={items} />
       <VerifyEmailBanner user={user} />
       <main id="main" className="flex grow flex-col">
         <div className="grow">{children}</div>

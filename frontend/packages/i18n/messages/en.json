@@ -50,7 +50,8 @@
       "regime": "This month's macro label and sectors in similar months",
       "companies": "Search every listed company"
     },
-    "firm": "Firm"
+    "firm": "Firm",
+    "invest": "Investment options"
   },
   "home": {
     "metaTitle": "analysisACE: FIRE planning and personal finance for Bangladesh",
@@ -350,6 +351,14 @@
           "a": "Yes. Every page, notice and PDF statement is available in Bangla and English, with Bangla digits."
         }
       }
+    },
+    "options": {
+      "eyebrow": "Capital beyond the stock market",
+      "title": "Every kind of capital a household holds",
+      "lead": "Sukuk, Islamic deposits, gold, land and family businesses sit next to shares in one picture. Read how each one works, then track the ones you own.",
+      "shariah": "Shariah investment options",
+      "alternative": "Alternative investments",
+      "cta": "See all investment options"
     }
   },
   "companies": {
@@ -2195,6 +2204,261 @@
       "adminEmail": "First admin's email",
       "adminEmailHint": "An existing analysisACE account.",
       "create": "Create firm"
+    }
+  },
+  "invest": {
+    "metaTitle": "Investment options",
+    "title": "Investment options in Bangladesh",
+    "intro": "A plain guide to the Shariah and alternative options Bangladeshi households use: what each one is, how its return works, what to check and how Zakat applies. Descriptions only; the choice is yours.",
+    "groups": {
+      "shariah": {
+        "title": "Shariah investment options",
+        "lead": "Sukuk, Islamic bank deposits and screened shares, where the return comes from profit or rent rather than interest."
+      },
+      "alternative": {
+        "title": "Alternative investments",
+        "lead": "Gold, property, businesses and other assets outside the stock market and the banks."
+      }
+    },
+    "labels": {
+      "about": "What it is",
+      "how": "How the return works",
+      "shariah": "Shariah view",
+      "checks": "Things to check first",
+      "zakat": "Zakat",
+      "track": "Tracking it in analysisACE"
+    },
+    "shariahNote": "analysisACE describes commonly held scholarly views. It does not issue fatwas.",
+    "zakatNote": "analysisACE's Zakat rules are provisional until a Shariah advisor approves them. Ask a scholar about your own situation.",
+    "ctaTrack": "Track it in My money",
+    "ctaSignUp": "Create a free account to track it",
+    "exploreShares": "Open the Shariah screen",
+    "back": "All investment options",
+    "options": {
+      "government-sukuk": {
+        "title": "Government investment sukuk",
+        "summary": "Ijarah sukuk issued by the government through Bangladesh Bank, paying rent-based profit twice a year.",
+        "about": "Bangladesh Government Investment Sukuk are certificates of part-ownership in government assets, such as project land or buildings. The government leases those assets and passes the rent on to sukuk holders. Bangladesh Bank sells new issues at auction, and part of each issue is set aside for individual investors.",
+        "how": "Holders receive rental profit at a rate fixed when the sukuk is issued, usually every six months, until the sukuk matures and the face value is paid back.",
+        "shariah": "The return is rent on real assets rather than interest on a loan, which is why the Ijarah structure is widely accepted by Shariah scholars.",
+        "checks": {
+          "a": "The profit rate, payment dates and maturity of the issue.",
+          "b": "How you would get your money back before maturity, since trading in the secondary market can be thin.",
+          "c": "Tax deducted at source on profit, and how the rate compares with T-bill yields and inflation."
+        },
+        "zakat": "Counted in zakatable wealth, together with profit you have received and still keep.",
+        "track": "Record each sukuk with its rate and dates. analysisACE lists upcoming payments and maturities and compares the rate with the T-bill yield and inflation."
+      },
+      "corporate-sukuk": {
+        "title": "Listed corporate sukuk",
+        "summary": "Sukuk issued by companies and banks and traded on the stock exchange.",
+        "about": "Companies and Islamic banks issue sukuk to fund specific assets or projects. Some are listed on the Dhaka Stock Exchange, so units change hands through a broker, like shares.",
+        "how": "Holders receive a share of the profit or rent from the underlying assets, at a rate set out in the issue documents. The market price moves with demand, so a sale before maturity can be above or below the purchase price.",
+        "shariah": "Each issue has its own structure (Ijarah, Mudaraba or Musharaka) and its own Shariah board opinion. The structure and the asset behind it decide whether it is compliant.",
+        "checks": {
+          "a": "The issuer's financial health, since the payments depend on it.",
+          "b": "The structure, the underlying asset and the Shariah board opinion in the prospectus.",
+          "c": "Trading volume on the exchange, which shows how easily units change hands."
+        },
+        "zakat": "Counted in zakatable wealth at market value, plus profit received and kept.",
+        "track": "Add the units from your BO account. analysisACE values them at the last traded price and includes them in your allocation and Zakat."
+      },
+      "mudaraba-savings": {
+        "title": "Mudaraba savings account",
+        "summary": "An Islamic bank savings account where the bank shares its investment profit with depositors.",
+        "about": "In a Mudaraba account you provide the money and the bank, as manager, invests it in Shariah-compliant business. Deposits and withdrawals work as in an ordinary savings account.",
+        "how": "Profit is shared in an agreed ratio. The bank announces a provisional rate during the year and a final rate when its accounts close, and the final rate can be higher or lower.",
+        "shariah": "Profit sharing takes the place of fixed interest. In principle, a loss on the bank's investments falls on the capital provider, not the manager.",
+        "checks": {
+          "a": "The bank's financial health, and whether it is under Bangladesh Bank restructuring.",
+          "b": "How much of your savings sits in one bank.",
+          "c": "The gap between the provisional and final profit rates in past years."
+        },
+        "zakat": "Counted in zakatable wealth at the full balance.",
+        "track": "Record the account and its expected rate. When the bank announces its final rate, enter it and analysisACE recalculates your return. The bank safety panel shows how much of your money is with each bank."
+      },
+      "mudaraba-term": {
+        "title": "Mudaraba term deposit",
+        "summary": "A fixed-term Islamic deposit, including monthly profit schemes.",
+        "about": "You place a sum with an Islamic bank for a fixed term, often one to five years. Monthly profit schemes are a common form that pay the profit out every month instead of adding it to the deposit.",
+        "how": "The bank pays a provisional profit rate during the term and adjusts it when the final rate is known. Closing the deposit early usually means a lower rate.",
+        "shariah": "As with the savings account, the return is a share of the bank's investment profit, not a promised interest rate.",
+        "checks": {
+          "a": "The term, how often profit is paid and the rate if the deposit is closed early.",
+          "b": "The bank's financial health and any limits on withdrawals.",
+          "c": "Tax deducted at source on profit, and the rate after inflation."
+        },
+        "zakat": "Counted in zakatable wealth at the full amount deposited.",
+        "track": "Record the deposit with its term and rate. analysisACE adds the maturity to your calendar, reminds you before it and records the tax deducted at source for your tax summary."
+      },
+      "mudaraba-dps": {
+        "title": "Mudaraba savings scheme",
+        "summary": "A monthly instalment scheme at an Islamic bank, the Shariah counterpart of a DPS.",
+        "about": "You commit to deposit a fixed amount every month for a set number of years. At the end you receive what you deposited plus the profit it earned.",
+        "how": "Profit is shared on the growing balance in the agreed ratio. Missed instalments or early closure usually reduce the profit paid.",
+        "shariah": "The scheme follows Mudaraba rules, so the return depends on the bank's actual investment profit.",
+        "checks": {
+          "a": "Whether the monthly amount fits comfortably within your monthly costs.",
+          "b": "The rules for missed instalments and early closure.",
+          "c": "The bank's financial health over the whole term."
+        },
+        "zakat": "Counted in zakatable wealth at the balance built up so far.",
+        "track": "Record the scheme, and its instalment as a recurring cost. analysisACE tracks the balance and the maturity date and shows how the scheme adds to your savings rate."
+      },
+      "hajj-savings": {
+        "title": "Hajj savings scheme",
+        "summary": "A monthly Mudaraba scheme for building up the cost of Hajj over several years.",
+        "about": "Islamic banks offer Hajj savings schemes that run for a chosen number of years, with monthly instalments sized to the expected cost of the journey.",
+        "how": "Instalments earn Mudaraba profit. At maturity the balance is paid out or used for Hajj registration, depending on the bank's rules.",
+        "shariah": "The scheme follows Mudaraba rules, and it saves towards an act of worship.",
+        "checks": {
+          "a": "The expected cost of Hajj in the year you plan to go, which changes over time.",
+          "b": "What happens to the money if plans change.",
+          "c": "The bank's financial health over the whole term."
+        },
+        "zakat": "Counted in zakatable wealth at the balance built up so far.",
+        "track": "Set Hajj as a goal with a target date. analysisACE shows how far the scheme has taken you and what is still needed."
+      },
+      "cash-waqf": {
+        "title": "Cash waqf",
+        "summary": "An endowment where the principal stays invested and the profit goes to charity.",
+        "about": "Cash waqf lets you endow a sum with an Islamic bank. The principal is kept and invested under Mudaraba, and the profit is paid each year to the charitable purposes you name, such as education, health or relief.",
+        "how": "The money is given for good and can no longer be withdrawn. Its value lies in the lasting charitable income it produces, not in a return to you.",
+        "shariah": "Waqf is a long-standing Islamic institution for continuing charity.",
+        "checks": {
+          "a": "The purposes the profit will support, and how the bank reports on them.",
+          "b": "That this is money you will not need back, since a waqf cannot be undone.",
+          "c": "Whether the gift counts towards an investment tax rebate in the current tax year."
+        },
+        "zakat": "No Zakat is due on money endowed as waqf, because it no longer belongs to you.",
+        "track": "Record the waqf as a giving goal. analysisACE keeps it apart from your net worth and notes it for your tax summary."
+      },
+      "perpetual-bond": {
+        "title": "Mudaraba perpetual bond",
+        "summary": "A bond issued by Islamic banks to raise capital, with no maturity date.",
+        "about": "Islamic banks issue Mudaraba perpetual bonds to strengthen their capital. Some are listed on the stock exchange. The bank does not have to repay the money on any set date.",
+        "how": "Holders receive a share of the bank's profit within a range set in the issue documents. Getting money back means selling units on the exchange, at whatever price buyers pay.",
+        "shariah": "The return is a share of profit under Mudaraba rules. Because the bond counts as bank capital, payments can be cut if the bank struggles.",
+        "checks": {
+          "a": "That there is no maturity: the money comes back only through a sale.",
+          "b": "The issuing bank's financial health, since these bonds absorb losses before deposits do.",
+          "c": "Trading volume and price history on the exchange."
+        },
+        "zakat": "Counted in zakatable wealth at market value.",
+        "track": "Add the units from your BO account. analysisACE values them at the last traded price and shows how much of your capital depends on one bank."
+      },
+      "shariah-shares": {
+        "title": "Shariah-screened DSE shares",
+        "summary": "Shares of listed companies that pass analysisACE's own Shariah screen.",
+        "about": "A share makes you a part-owner of a business. For a share to be considered Shariah-compliant, the company's main business must be permissible, and its debt, interest income and cash holdings must stay within set limits.",
+        "how": "Returns come from dividends and from changes in the share price, which can rise or fall a lot. There is no promised return.",
+        "shariah": "analysisACE screens every listed company with two published methods, AAOIFI-style and S&P-style, and shows which ratio decided each result. Dividend income from non-permissible sources is purified by giving it to charity.",
+        "checks": {
+          "a": "Which screen a company passes, and why.",
+          "b": "How much of your capital is in shares compared with steadier holdings.",
+          "c": "How you will purify any dividend income from non-permissible sources."
+        },
+        "zakat": "Counted by the shares method you choose: market value, or your part of the company's zakatable assets.",
+        "track": "Import your broker statement. analysisACE shows each holding's Shariah status, the drift from your target mix and the Zakat on your shares."
+      },
+      "gold": {
+        "title": "Gold and jewellery",
+        "summary": "Gold bars, coins and jewellery, valued by weight and karat.",
+        "about": "Many Bangladeshi households keep part of their wealth as gold, mostly as jewellery. Gold earns no income, but its price in taka has tended to rise when the taka weakens.",
+        "how": "The return is the change in the gold price between purchase and sale. Jewellery usually sells for less than its weight in gold, because making charges are not recovered.",
+        "shariah": "Gold is permissible to own. Gold must be exchanged hand to hand, so gold bought on credit or through paper contracts needs care.",
+        "checks": {
+          "a": "The karat and weight, written on the receipt.",
+          "b": "Making charges and the dealer's buy-back terms.",
+          "c": "Where it is kept safe, and whether it is insured."
+        },
+        "zakat": "Counted in zakatable wealth at market value, by weight and karat. Gold is also one basis of the nisab.",
+        "track": "Record each piece by weight and karat. analysisACE values it from the latest gold price and includes it in your net worth and Zakat."
+      },
+      "property": {
+        "title": "Land, flats and rental property",
+        "summary": "Land, plots, apartments and property let out for rent.",
+        "about": "Property is the largest asset for many families in Bangladesh. It may be a home, a plot kept for the future or a flat let out for rental income.",
+        "how": "Rental property earns rent each month. All property can rise or fall in value, but prices are not quoted daily and a sale can take months.",
+        "shariah": "Owning and letting property is permissible. Property bought with interest-based finance raises separate questions.",
+        "checks": {
+          "a": "Clear title: registration, mutation and the deed records.",
+          "b": "Rent left after service charges, repairs, tax and empty months.",
+          "c": "How long a sale might take, and the registration costs on buying and selling."
+        },
+        "zakat": "A family home and land kept for use are not counted. Property bought to resell is counted at market value. For rental property, saved rent is counted as cash.",
+        "track": "Record each property with its cost, rent and documents. analysisACE reminds you to update its value, works out the return from rent and price changes, and keeps it apart from investable capital in your FIRE plan."
+      },
+      "business": {
+        "title": "Private business and partnership",
+        "summary": "A stake in a family business, a shop or a partnership.",
+        "about": "Many people put savings into a business run by themselves, family or friends. The stake can be a share of a company or a partnership, written or unwritten.",
+        "how": "The return is a share of the profit plus any rise in the business's value. Profit varies, and losses are shared too.",
+        "shariah": "A partnership that shares profit and loss (Musharaka) is a classic Islamic structure. A fixed return promised whatever the results looks like interest, and analysisACE flags it.",
+        "checks": {
+          "a": "Whether the business is registered and the agreement is in writing.",
+          "b": "How profit and loss are shared, and how you can exit.",
+          "c": "How a promised return compares with the T-bill yield. A much higher promise is a warning sign."
+        },
+        "zakat": "Counted on your part of the business's zakatable assets, such as cash, stock and money owed to it. If those are not known, the full value of the stake is used.",
+        "track": "Record the stake, money added and profit received. analysisACE works out the return as XIRR, keeps the agreement with your records and walks you through a due-diligence checklist."
+      },
+      "agriculture": {
+        "title": "Agricultural ventures",
+        "summary": "Fish farming, poultry, cattle and other farm projects.",
+        "about": "Fish ponds, poultry farms and cattle fattening are common ways to put savings to work, often through relatives or local partners.",
+        "how": "Profit comes when the harvest or the animals are sold, usually once a season or a year. Disease, weather and prices can cut or wipe out a season's profit.",
+        "shariah": "Farm partnerships that share profit and loss are permissible. A fixed promised return is flagged, as with any partnership.",
+        "checks": {
+          "a": "Who runs it day to day, and how they report to you.",
+          "b": "Cover against disease and flooding, if any is available.",
+          "c": "A written agreement that sets out how profit and loss are shared."
+        },
+        "zakat": "Treated as a business by default. Farm produce can have its own Zakat rules (ushr), on which a scholar can advise.",
+        "track": "Record the venture with the money put in and each payout. analysisACE shows the return over time and the share of your wealth tied up in it."
+      },
+      "private-loan": {
+        "title": "Private loans given",
+        "summary": "Money lent to relatives, friends or a business.",
+        "about": "Lending to people you know is common in Bangladesh, usually to help someone through a need.",
+        "how": "A loan given as help (qard hasan) earns nothing and is paid back at the amount lent. Repayment can be uncertain, so a clear record matters.",
+        "shariah": "Charging interest on a loan is not permissible. analysisACE flags a loan that pays a fixed extra amount, with the reason.",
+        "checks": {
+          "a": "A written record of the amount, the date and the expected repayment.",
+          "b": "Whether you can manage if it is repaid late or not at all.",
+          "c": "Whether any return is a fixed extra amount, which would make it interest."
+        },
+        "zakat": "Counted while it is expected to be repaid. Money that is unlikely to come back is left out until it does.",
+        "track": "Record the loan with the borrower and the expected repayment date. analysisACE reminds you when it is due and counts it in Zakat while it is recoverable."
+      },
+      "startup": {
+        "title": "Startups and private equity",
+        "summary": "Shares in young or unlisted companies.",
+        "about": "Some people invest in startups or unlisted companies, directly or with a group of investors. These shares are not traded on an exchange.",
+        "how": "Most of the return, if any, comes when the company is sold or listed, often many years later. Many startups fail and the money is lost.",
+        "shariah": "A stake in a permissible business is acceptable. Convertible notes and preference shares with fixed returns need a closer look.",
+        "checks": {
+          "a": "What the company does, and whether its main business is permissible.",
+          "b": "The rights your shares carry, and the documents that prove them.",
+          "c": "That this is money you can leave locked up for years, or lose."
+        },
+        "zakat": "Treated as a business stake: your part of the company's zakatable assets, or the full value if those are not known.",
+        "track": "Record the stake and any valuation updates. analysisACE leaves it out of your investable base by default, so your FIRE plan does not depend on it."
+      },
+      "collectibles": {
+        "title": "Collectibles",
+        "summary": "Art, rare coins, stamps and other items kept for their value.",
+        "about": "Collectibles are personal items that can gain value over time. Their price depends on what a buyer will pay, which can be hard to know.",
+        "how": "There is no income. Any return comes from selling for more than the purchase price, after dealer fees.",
+        "shariah": "Generally permissible to own, as long as the item itself is permissible.",
+        "checks": {
+          "a": "Proof that the item is genuine, and its condition.",
+          "b": "Who would buy it, and how long a sale might take.",
+          "c": "Safe storage and insurance."
+        },
+        "zakat": "Not counted by default when kept for personal use. Items bought to resell can be counted as trade goods.",
+        "track": "Record each item with its cost and an occasional valuation. analysisACE includes it in your net worth and reminds you to revalue it."
+      }
     }
   }
 }

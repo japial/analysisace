@@ -33,9 +33,11 @@ import type { ReactNode } from "react";
 
 import { Disclaimer } from "@/components/disclaimer";
 import { Hero } from "@/components/home/hero";
+import { OptionList } from "@/components/invest/option-list";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 import { formatterFor } from "@/lib/fmt";
+import { INVEST_GROUPS, optionsIn } from "@/lib/invest";
 import { getCurrentUser } from "@/lib/session";
 import { cn } from "@/lib/utils";
 
@@ -151,7 +153,8 @@ function Tile({ children, className }: { children: ReactNode; className?: string
 /**
  * The landing page, built around FIRE (financial independence): what FIRE means, why the
  * savings rate matters most, the three ACE levers that move a FIRE date, what a plan must
- * handle in Bangladesh, the questions it answers, the stock tools as one kind of capital,
+ * handle in Bangladesh, the questions it answers, the Shariah and alternative investment
+ * options (F25, F26), the stock tools as one kind of capital,
  * how to start, principles, common questions and a call to action. Projections are
  * described as projections; the copy never tells anyone what to buy or sell (PRD section 0).
  */
@@ -281,6 +284,34 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
             </li>
           ))}
         </ul>
+      </section>
+
+      {/* Investment options (F25, F26): every kind of capital, each with its own guide page. */}
+      <section id="options" aria-labelledby="options-title" className="border-y border-border bg-muted/40 py-16 lg:py-24">
+        <div className="container">
+          <SectionHeading
+            id="options-title"
+            eyebrow={t("home.options.eyebrow")}
+            title={t("home.options.title")}
+            lead={t("home.options.lead")}
+          />
+          <div className="mt-12 grid gap-4 lg:grid-cols-2 lg:gap-5">
+            {INVEST_GROUPS.map((group) => (
+              <div key={group} className="rounded-2xl border border-border bg-card p-3 sm:p-4">
+                <h3 className="px-3 pt-2 pb-3 font-display text-xl font-semibold text-mono">{t(`home.options.${group}`)}</h3>
+                <OptionList options={optionsIn(group)} />
+              </div>
+            ))}
+          </div>
+          <div className="mt-8 flex justify-center">
+            <Button variant="outline" asChild>
+              <Link href="/invest">
+                {t("home.options.cta")}
+                <ArrowRight className="rtl:rotate-180" />
+              </Link>
+            </Button>
+          </div>
+        </div>
       </section>
 
       {/* FIRE in Bangladesh: what a plan has to handle here. */}

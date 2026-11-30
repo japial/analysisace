@@ -16,6 +16,7 @@ import { cn } from "@/lib/utils";
 
 import { LocaleSwitcher } from "./locale-switcher";
 import { NAV_ICONS } from "./nav-icons";
+import { SiteNavbar } from "./site-navbar";
 import { ThemeToggle } from "./theme-toggle";
 import { UserMenu } from "./user-menu";
 
@@ -24,7 +25,7 @@ interface Props {
   items: NavItem[];
 }
 
-/** Metronic Layout 9 header: logo, search and account controls in a fixed top bar. */
+/** Metronic Layout 9 header: logo, main menu and account controls in a fixed top bar. */
 export function SiteHeader({ user, items }: Props) {
   const t = useTranslations();
   const sticky = useScrollPosition() > 0;
@@ -37,16 +38,15 @@ export function SiteHeader({ user, items }: Props) {
       )}
     >
       <div className="container flex items-center justify-between gap-2.5">
-        <div className="flex items-center gap-1 lg:w-[320px]">
+        <div className="flex min-w-0 items-center gap-1 lg:gap-8">
           <MobileMenu items={items} />
           <Link href="/" className="shrink-0">
             <Logo wordmark="sm" />
           </Link>
+          <SiteNavbar items={items} />
         </div>
 
-        <SearchForm className="hidden md:block" />
-
-        <div className="flex items-center justify-end gap-2 lg:w-[320px]">
+        <div className="flex shrink-0 items-center justify-end gap-2">
           <LocaleSwitcher />
           <ThemeToggle />
           {user ? (
@@ -68,12 +68,12 @@ export function SiteHeader({ user, items }: Props) {
   );
 }
 
-/** Company search. A plain GET form, so it works before scripts load. */
-function SearchForm({ className, id = "header-search" }: { className?: string; id?: string }) {
+/** Company search in the phone menu. A plain GET form, so it works before scripts load. */
+function SearchForm({ id = "menu-search" }: { id?: string }) {
   const t = useTranslations("nav");
   const locale = useLocale();
   return (
-    <form action={`/${locale}/companies`} role="search" className={className}>
+    <form action={`/${locale}/companies`} role="search">
       <label htmlFor={id} className="sr-only">
         {t("searchPlaceholder")}
       </label>
@@ -125,7 +125,7 @@ function MobileMenu({ items }: { items: NavItem[] }) {
             <SheetTitle>{t("nav.label")}</SheetTitle>
           </SheetHeader>
           <SheetBody className="space-y-4 overflow-y-auto p-4">
-            <SearchForm id="menu-search" />
+            <SearchForm />
             <nav aria-label={t("nav.label")} className="flex flex-col gap-1">
               {items.map((item) =>
                 item.children ? (
