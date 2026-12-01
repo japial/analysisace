@@ -27,7 +27,7 @@ export default async function AuthLayout({ children, params }: Props) {
       </div>
       <main className="flex grow flex-col items-center justify-center px-4 pb-10">
         <Link href="/" className="mb-5">
-          <Logo markClassName="size-10" wordmarkClassName="text-2xl" />
+          <Logo className="text-2xl" />
         </Link>
         <Card className="w-full max-w-[400px]">
           <CardContent className="p-6">{children}</CardContent>

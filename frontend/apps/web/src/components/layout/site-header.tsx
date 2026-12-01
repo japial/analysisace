@@ -41,7 +41,7 @@ export function SiteHeader({ user, items }: Props) {
         <div className="flex min-w-0 items-center gap-1 lg:gap-8">
           <MobileMenu items={items} />
           <Link href="/" className="shrink-0">
-            <Logo wordmark="sm" />
+            <Logo className="text-lg sm:text-xl" />
           </Link>
           <SiteNavbar items={items} />
         </div>
